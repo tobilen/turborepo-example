@@ -1,0 +1,13 @@
+
+> app@0.0.0 build /Users/Tobias.Lengsholz/projects/turborepo-example/apps/app
+> tsc && vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 39 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB │ gzip:  0.30 kB
+dist/assets/index-CSyhVof2.css   10.76 kB │ gzip:  2.73 kB
+dist/assets/index-S_A3CKE5.js   168.01 kB │ gzip: 53.88 kB
+✓ built in 338ms

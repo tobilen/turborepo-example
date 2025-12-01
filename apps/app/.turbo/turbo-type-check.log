@@ -1,0 +1,4 @@
+
+> app@0.0.0 type-check /Users/Tobias.Lengsholz/projects/turborepo-example/apps/app
+> tsc --noEmit
+

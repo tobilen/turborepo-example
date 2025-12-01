@@ -1,0 +1,4 @@
+
+> ui@0.0.0 type-check /Users/Tobias.Lengsholz/projects/turborepo-example/packages/ui
+> tsc --noEmit
+

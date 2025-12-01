@@ -1,0 +1,21 @@
+{
+  "name": "turborepo-example",
+  "version": "1.0.0",
+  "description": "Turborepo monorepo example",
+  "private": true,
+  "packageManager": "pnpm@10.20.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.5.3"
+  }
+}
